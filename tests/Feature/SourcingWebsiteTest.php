@@ -58,6 +58,8 @@ class SourcingWebsiteTest extends TestCase
         $response->assertDontSee('SUN ASIA');
         $response->assertDontSee('BRAKBDDH');
         $response->assertDontSee('BRAC Bank');
+        $response->assertDontSee('TEXORA_SOURCING_PROFILE.pdf', false);
+        $response->assertDontSee('Download Company Profile', false);
     }
 
     /**

@@ -173,13 +173,6 @@
                     <x-textile-icon name="hanger" class="w-4 h-4 text-brand-gold" />
                     <span>Browse Products &rarr;</span>
                 </a>
-
-                <a href="{{ asset('files/TEXORA_SOURCING_PROFILE.pdf') }}"
-                   download="TEXORA_SOURCING_PROFILE.pdf"
-                   class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-brand-gold hover:text-amber-300 transition-colors underline underline-offset-4 py-2">
-                    <x-textile-icon name="fabric-roll" class="w-4 h-4" />
-                    Download Company Profile (PDF)
-                </a>
             </div>
         </div>
     </div>
