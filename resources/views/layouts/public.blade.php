@@ -253,7 +253,7 @@
                         </div>
                     </div>
 
-                    <!-- 5. Global Buyers Group (Retailers, Policy, Terms, Banking) -->
+                    <!-- 5. Global Buyers Group (Markets, Policy & Terms) -->
                     <div class="relative" x-data="{ open: false }" @mouseenter="open = true" @mouseleave="open = false">
                         <button type="button" 
                                 @click="open = !open"
@@ -288,15 +288,6 @@
                                     <div>
                                         <div class="text-xs font-bold text-slate-900 group-hover:text-brand-navy">Commercial Policy & Terms</div>
                                         <div class="text-[11px] text-slate-500">45 Days T/T & 60–90 Days L/C.</div>
-                                    </div>
-                                </a>
-                                <a href="{{ route('buyers') }}#banking" class="flex items-start gap-2.5 p-2.5 rounded-lg hover:bg-slate-50 transition-colors group">
-                                    <div class="w-8 h-8 rounded-lg bg-brand-navy/5 text-brand-navy group-hover:bg-brand-navy group-hover:text-brand-gold flex items-center justify-center flex-shrink-0 mt-0.5 transition-colors">
-                                        <span class="material-symbols-outlined" style="font-size: 18px;">account_balance</span>
-                                    </div>
-                                    <div>
-                                        <div class="text-xs font-bold text-slate-900 group-hover:text-brand-navy">BRAC Bank Credentials</div>
-                                        <div class="text-[11px] text-slate-500">SWIFT: BRAKBDDH for trade credit.</div>
                                     </div>
                                 </a>
                             </div>
@@ -403,7 +394,6 @@
                 <div x-show="activeAccordion === 'buyers'" class="pl-4 py-1 space-y-1 text-xs text-slate-600">
                     <a href="{{ route('buyers') }}" class="block py-1 hover:text-brand-navy">Global Retail Markets (North America, Europe & Latin America)</a>
                     <a href="{{ route('buyers') }}#policy" class="block py-1 hover:text-brand-navy">Commercial Policy & Lead Times (45d T/T, 60-90d L/C)</a>
-                    <a href="{{ route('buyers') }}#banking" class="block py-1 hover:text-brand-navy">BRAC Bank Credentials & SWIFT</a>
                 </div>
             </div>
 
@@ -709,9 +699,9 @@
                     </div>
                 </div>
 
-                <!-- Col 4: Corporate & Banking Due Diligence -->
+                <!-- Col 4: Corporate Office & Direct Contact -->
                 <div class="space-y-4">
-                    <h3 class="text-xs font-bold uppercase tracking-widest text-brand-gold mb-4">Corporate & Banking</h3>
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-brand-gold mb-4">Corporate Office</h3>
                     <div class="space-y-2 text-xs text-slate-300">
                         <div>
                             <span class="text-slate-400 block font-medium">Head Office:</span>
@@ -720,13 +710,6 @@
                         <div>
                             <span class="text-slate-400 block font-medium">Managing Director & CEO:</span>
                             <span class="text-white font-medium">Md. Ataul Hai (19+ Yrs Apparel Experience)</span>
-                        </div>
-                        <div>
-                            <span class="text-slate-400 block font-medium">Bank Information:</span>
-                            <span class="text-white font-medium">BRAC Bank PLC.</span>
-                            <span class="block text-slate-400">Branch: Uttara Sonargaon Janapath</span>
-                            <span class="block text-slate-400">SWIFT: <span class="text-brand-gold-light font-mono font-bold">BRAKBDDH</span></span>
-                            <span class="block text-slate-400">Account: 2075560740001</span>
                         </div>
                         <div class="pt-2">
                             <span class="text-slate-400 block font-medium">Direct Inquiry:</span>

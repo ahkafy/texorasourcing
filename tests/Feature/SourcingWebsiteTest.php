@@ -34,6 +34,10 @@ class SourcingWebsiteTest extends TestCase
             $response->assertDontSee('Suzy Shier', false);
             $response->assertDontSee('Sun Asia', false);
             $response->assertDontSee('Nordstrom', false);
+            $response->assertDontSee('BRAC Bank', false);
+            $response->assertDontSee('BRAKBDDH', false);
+            $response->assertDontSee('2075560740001', false);
+            $response->assertDontSee('Uttara Sonargaon Janapath', false);
         }
     }
 
@@ -52,7 +56,8 @@ class SourcingWebsiteTest extends TestCase
         $response->assertDontSee('ARDENE');
         $response->assertDontSee('SUZY SHIER');
         $response->assertDontSee('SUN ASIA');
-        $response->assertSee('BRAKBDDH');
+        $response->assertDontSee('BRAKBDDH');
+        $response->assertDontSee('BRAC Bank');
     }
 
     /**

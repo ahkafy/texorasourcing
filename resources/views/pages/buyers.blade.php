@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
 @section('title', 'Global Retail Markets & Commercial Terms | Texora Sourcing')
-@section('meta_description', 'Discover how Texora Sourcing serves international retail buyers across North America, Europe, and Latin America with transparent 45-90 day lead times and tier-1 bank credentials.')
+@section('meta_description', 'Discover how Texora Sourcing serves international retail buyers across North America, Europe, and Latin America with transparent 45-90 day lead times and transparent L/C & T/T commercial terms.')
 
 @section('content')
 <!-- Header Banner (Full-Bleed Luxury Editorial Hero with Background Image) -->
@@ -29,7 +29,7 @@
             </h1>
             <div class="w-14 h-0.5 bg-gradient-to-r from-brand-gold via-amber-300 to-brand-gold mt-4 rounded-full"></div>
             <p class="text-base sm:text-lg text-slate-200 mt-4 leading-relaxed">
-                Discover our global export markets across North America, Europe, and Latin America, our "Minimum Price, Maximum Quality" business policy, and transparent commercial banking credentials.
+                Discover our global export markets across North America, Europe, and Latin America, our "Minimum Price, Maximum Quality" business policy, and transparent L/C & T/T commercial payment terms.
             </p>
         </div>
     </div>
@@ -138,7 +138,7 @@
 </section>
 
 <!-- Business Policy & What You Gain (Slide 9) -->
-<section class="py-20 bg-slate-50 border-t border-b border-slate-200 relative overflow-hidden">
+<section id="policy" class="py-20 bg-slate-50 border-t border-b border-slate-200 relative overflow-hidden">
     <!-- Watermarks -->
     <x-textile-watermark motif="thread-spool" class="absolute -left-16 bottom-10 w-96 h-96 text-brand-navy/[0.025] pointer-events-none select-none" />
     <x-textile-watermark motif="measuring-tape" class="absolute -right-16 top-10 w-96 h-96 text-brand-gold/[0.035] pointer-events-none select-none" />
@@ -237,7 +237,7 @@
     </div>
 </section>
 
-<!-- Commercial Terms & Bank Due Diligence (Slide 5 & 9) -->
+<!-- Commercial Terms & Payment Modes (Slide 9) -->
 <section class="py-20 bg-white relative overflow-hidden">
     <!-- Watermarks -->
     <x-textile-watermark motif="button" class="absolute -left-16 bottom-10 w-96 h-96 text-brand-navy/[0.025] pointer-events-none select-none" />
@@ -247,10 +247,10 @@
         <div class="text-center max-w-3xl mx-auto mb-16">
             <span class="text-xs uppercase font-bold tracking-widest text-brand-gold">Financial Security</span>
             <h2 class="text-3xl sm:text-4xl font-serif font-bold text-brand-navy mt-1">
-                Commercial Terms & Banking Credentials
+                Commercial Terms & Payment Modes
             </h2>
             <p class="text-sm text-slate-600 mt-2">
-                Clear, transparent payment modes and premier banking partners for complete financial reliability.
+                Clear, transparent payment modes and reliable delivery schedules for international trade.
             </p>
         </div>
 
@@ -263,19 +263,19 @@
                 <div class="max-w-md text-white space-y-1.5">
                     <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-gold block">International Trade Security</span>
                     <h3 class="text-xl sm:text-2xl font-bold text-white">Reliable L/C & Express T/T Export Fulfillment</h3>
-                    <p class="text-xs text-slate-200 leading-relaxed">Backed by BRAC Bank PLC. with seamless FOB Chittagong & Air Freight dispatch.</p>
+                    <p class="text-xs text-slate-200 leading-relaxed">Seamless FOB Chittagong Port & Dhaka Air Freight dispatch worldwide.</p>
                 </div>
             </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="max-w-4xl mx-auto">
             
             <!-- Payment Methods Card -->
             <div class="bg-slate-50 p-8 rounded-lg border border-slate-200 shadow-sm space-y-4">
                 <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Mode of Payment</span>
                 <h3 class="text-2xl font-serif font-bold text-brand-navy">Accepted Payment Modes</h3>
                 
-                <div class="space-y-4 text-xs text-slate-700 pt-2">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-700 pt-2">
                     <div class="p-4 bg-white rounded-xl border">
                         <strong class="text-brand-navy block text-sm font-bold mb-1 flex items-center gap-1.5">
                             <x-textile-icon name="fabric-roll" class="w-4 h-4 text-brand-gold-dark" />
@@ -294,42 +294,6 @@
                 <p class="text-[11px] text-slate-500 italic">
                     "Timing depends on product quantity. We know the value of time and keep our commitment."
                 </p>
-            </div>
-
-            <!-- Official Bank Details Card (Slide 5) -->
-            <div class="bg-slate-50 p-8 rounded-lg border border-slate-200 shadow-sm space-y-4">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Banking Due Diligence</span>
-                    <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-bold">Tier-1 Bank</span>
-                </div>
-                <h3 class="text-2xl font-serif font-bold text-brand-navy">BRAC Bank PLC.</h3>
-                
-                <div class="space-y-2.5 text-xs text-slate-700 pt-2 font-mono">
-                    <div class="flex justify-between border-b border-slate-200 pb-1.5 font-sans">
-                        <span class="text-slate-500">Company Legal Name:</span>
-                        <span class="text-brand-navy font-bold">Texora Sourcing Bangladesh</span>
-                    </div>
-                    <div class="flex justify-between border-b border-slate-200 pb-1.5 font-sans">
-                        <span class="text-slate-500">Bank Name:</span>
-                        <span class="text-brand-navy font-semibold">BRAC Bank PLC.</span>
-                    </div>
-                    <div class="flex justify-between border-b border-slate-200 pb-1.5 font-sans">
-                        <span class="text-slate-500">Branch:</span>
-                        <span class="text-brand-navy">Uttara Sonargaon Janapath Branch</span>
-                    </div>
-                    <div class="flex justify-between border-b border-slate-200 pb-1.5">
-                        <span class="text-slate-500 font-sans">SWIFT Code:</span>
-                        <span class="text-brand-navy font-bold text-sm tracking-wider bg-amber-50 px-2 py-0.5 rounded border border-brand-gold/30">BRAKBDDH</span>
-                    </div>
-                    <div class="flex justify-between pt-1">
-                        <span class="text-slate-500 font-sans">Account Number:</span>
-                        <span class="text-brand-navy font-bold text-sm bg-slate-100 px-2 py-0.5 rounded">2075560740001</span>
-                    </div>
-                </div>
-
-                <div class="mt-4 pt-3 border-t border-slate-200 text-[11px] text-slate-600 font-sans">
-                    BRAC Bank is one of Bangladesh's premier tier-1 international commercial banks, accredited by global financial regulators.
-                </div>
             </div>
 
         </div>

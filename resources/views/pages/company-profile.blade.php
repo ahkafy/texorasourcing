@@ -43,20 +43,19 @@
 <section class="py-16 bg-slate-100" 
          x-data="{ 
             currentSlide: 1, 
-            totalSlides: 12,
+            totalSlides: 11,
             slides: [
                 { id: 1, title: 'Company Profile Cover', file: 'slide-01-cover.jpg', desc: 'Your ultimate buying and sourcing destination in Bangladesh.' },
                 { id: 2, title: 'Your End-to-End Sourcing Partner', file: 'slide-02-introduction.jpg', desc: 'Digitization, automation, and full-spectrum manufacturing platform.' },
                 { id: 3, title: 'Mission, Vision & Values', file: 'slide-03-mission-vision.jpg', desc: 'A culture of trust, human dignity, and customer satisfaction.' },
                 { id: 4, title: 'Organization & Team Structure', file: 'slide-04-organization-team.jpg', desc: '34 professionals, 12 QC controllers, 6 merchandisers.' },
-                { id: 5, title: 'Company Details & Banking', file: 'slide-05-company-details.jpg', desc: 'BRAC Bank PLC SWIFT BRAKBDDH and corporate details.' },
-                { id: 6, title: '8 Sourcing Services', file: 'slide-06-services.jpg', desc: 'Customer satisfaction is our commitment: enquiries to buyer visits.' },
-                { id: 7, title: 'Product Portfolio', file: 'slide-07-product-portfolio.jpg', desc: 'What we source: Knitwear, Woven, and Sweaters.' },
-                { id: 8, title: 'Quality Assurance System', file: 'slide-08-quality-assurance.jpg', desc: 'Quality you can rely on: 5-pillar QA framework.' },
-                { id: 9, title: 'Business Policy & Lead Times', file: 'slide-09-business-policy.jpg', desc: 'Minimum price, maximum quality: 45 days T/T, 60/90 days L/C.' },
-                { id: 10, title: 'From Sample to Shipment', file: 'slide-10-sample-to-shipment.jpg', desc: 'Supplier credibility, material sourcing, and sampling approval.' },
-                { id: 11, title: 'Message from Managing Director & CEO', file: 'slide-12-leadership-ceo.jpg', desc: 'Md. Ataul Hai with 19+ years apparel manufacturing leadership.' },
-                { id: 12, title: 'Thank You & Corporate Office', file: 'slide-13-thank-you-contact.jpg', desc: 'Let\'s build your next collection together in Uttara, Dhaka.' }
+                { id: 5, title: '8 Sourcing Services', file: 'slide-06-services.jpg', desc: 'Customer satisfaction is our commitment: enquiries to buyer visits.' },
+                { id: 6, title: 'Product Portfolio', file: 'slide-07-product-portfolio.jpg', desc: 'What we source: Knitwear, Woven, and Sweaters.' },
+                { id: 7, title: 'Quality Assurance System', file: 'slide-08-quality-assurance.jpg', desc: 'Quality you can rely on: 5-pillar QA framework.' },
+                { id: 8, title: 'Business Policy & Lead Times', file: 'slide-09-business-policy.jpg', desc: 'Minimum price, maximum quality: 45 days T/T, 60/90 days L/C.' },
+                { id: 9, title: 'From Sample to Shipment', file: 'slide-10-sample-to-shipment.jpg', desc: 'Supplier credibility, material sourcing, and sampling approval.' },
+                { id: 10, title: 'Message from Managing Director & CEO', file: 'slide-12-leadership-ceo.jpg', desc: 'Md. Ataul Hai with 19+ years apparel manufacturing leadership.' },
+                { id: 11, title: 'Thank You & Corporate Office', file: 'slide-13-thank-you-contact.jpg', desc: 'Let\'s build your next collection together in Uttara, Dhaka.' }
             ]
          }">
     <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
@@ -147,7 +146,7 @@
                 </div>
                 <h3 class="text-lg font-serif font-bold text-brand-navy">45 Days T/T • 60–90 Days L/C</h3>
                 <p class="text-xs text-slate-600 leading-relaxed">
-                    Transparent, reliable delivery cycles backed by BRAC Bank PLC (SWIFT BRAKBDDH) and long-standing international retail trust.
+                    Transparent, reliable delivery cycles backed by strict commercial discipline and long-standing international retail trust.
                 </p>
             </div>
         </div>

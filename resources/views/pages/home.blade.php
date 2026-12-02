@@ -1164,7 +1164,7 @@
     </div>
 </section>
 
-<!-- Sourcing Lead-Time & Banking Due Diligence (Off-White Section with Watermarks) -->
+<!-- Sourcing Lead-Time & Commercial Terms (Off-White Section with Watermarks) -->
 <section class="py-20 sm:py-24 bg-slate-50 border-b border-slate-200/80 relative overflow-hidden">
     <!-- Background Watermark Icons: Measuring Tape, Fabric Roll & Thread Spool -->
     <x-textile-watermark motif="measuring-tape" class="absolute -right-12 top-6 w-80 h-80 text-brand-navy/[0.03] pointer-events-none select-none" />
@@ -1175,7 +1175,7 @@
         <div class="text-center max-w-3xl mx-auto mb-16">
             <span class="text-xs uppercase font-bold tracking-[0.2em] text-brand-gold-dark">Commercial Confidence</span>
             <h2 class="text-3xl sm:text-4xl font-serif font-bold text-brand-navy mt-1">
-                Transparent Lead Times & Banking Credentials
+                Transparent Commercial Terms & Lead Times
             </h2>
             <div class="w-12 h-0.5 bg-gradient-to-r from-brand-gold-dark via-brand-gold to-amber-300 mx-auto mt-3 rounded-full"></div>
             <p class="text-sm text-slate-600 mt-2">
@@ -1202,7 +1202,7 @@
             </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             
             <!-- Lead Time Card 1 -->
             <div class="bg-white p-8 rounded-lg border border-slate-200 shadow-sm flex flex-col justify-between group hover:border-brand-gold/60 transition-colors">
@@ -1241,40 +1241,6 @@
                 </div>
                 <div class="mt-6 pt-4 border-t border-slate-100 text-xs text-brand-gold-dark font-bold relative z-10">
                     Payment: Advance Deposit + Balance upon B/L Copy
-                </div>
-            </div>
-
-            <!-- Due Diligence / Bank Details Card (Slide 5) -->
-            <div class="bg-white p-8 rounded-lg border border-slate-200 shadow-sm flex flex-col justify-between group hover:border-brand-gold/60 transition-colors">
-                <div>
-                    <div class="w-10 h-10 rounded-xl bg-brand-navy/5 text-brand-navy mb-4 flex items-center justify-center group-hover:bg-brand-navy group-hover:text-brand-gold transition-colors">
-                        <x-textile-icon name="techpack" class="w-5 h-5" />
-                    </div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-brand-gold-dark">Buyer Due Diligence</span>
-                    <h3 class="text-2xl font-serif font-bold text-brand-navy mt-1">Banking Information</h3>
-                    
-                    <div class="mt-4 space-y-2 text-xs text-slate-700">
-                        <div class="flex justify-between border-b border-slate-100 pb-1">
-                            <span class="text-slate-500">Bank Name:</span>
-                            <span class="font-bold text-brand-navy">BRAC Bank PLC.</span>
-                        </div>
-                        <div class="flex justify-between border-b border-slate-100 pb-1">
-                            <span class="text-slate-500">Branch:</span>
-                            <span class="font-semibold text-slate-800">Uttara Sonargaon Janapath</span>
-                        </div>
-                        <div class="flex justify-between border-b border-slate-100 pb-1">
-                            <span class="text-slate-500">SWIFT Code:</span>
-                            <span class="font-mono font-bold text-brand-gold-dark">BRAKBDDH</span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span class="text-slate-500">Account No:</span>
-                            <span class="font-mono font-bold text-slate-800">2075560740001</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="mt-6 pt-4 border-t border-slate-100 text-xs text-slate-500">
-                    Company: <strong class="text-slate-800">Texora Sourcing Bangladesh</strong> (Est. 2015)
                 </div>
             </div>
 

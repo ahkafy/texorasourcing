@@ -131,24 +131,6 @@
                         </div>
                     </div>
                 </div>
-
-                <!-- Banking Credentials Card (Slide 5) -->
-                <div class="bg-white p-6 rounded-lg border border-slate-200 shadow-sm space-y-3 relative overflow-hidden">
-                    <x-textile-watermark motif="thread-spool" class="absolute -right-8 -bottom-8 w-44 h-44 text-brand-gold/[0.03] pointer-events-none select-none" />
-                    <div class="flex items-center justify-between relative z-10">
-                        <span class="text-xs uppercase font-bold tracking-wider text-brand-gold">Banking Information</span>
-                        <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[10px] font-bold">Tier-1 Bank</span>
-                    </div>
-                    <h3 class="text-xl font-serif font-bold text-brand-navy relative z-10">BRAC Bank PLC.</h3>
-                    
-                    <div class="space-y-1.5 text-xs text-slate-700 font-mono relative z-10">
-                        <div><span class="text-slate-500 font-sans">Branch:</span> Uttara Sonargaon Janapath Branch</div>
-                        <div><span class="text-slate-500 font-sans">SWIFT Code:</span> <strong class="text-brand-navy font-bold bg-amber-50 px-2 py-0.5 rounded border border-brand-gold/30">BRAKBDDH</strong></div>
-                        <div><span class="text-slate-500 font-sans">Account No:</span> <strong class="bg-slate-100 px-2 py-0.5 rounded">2075560740001</strong></div>
-                        <div><span class="text-slate-500 font-sans">Mode of Payment:</span> <strong class="text-slate-900">L/C & T/T</strong></div>
-                    </div>
-                </div>
-
             </div>
 
             <!-- Right Column: Sourcing Inquiry & Visit Booking Form -->
